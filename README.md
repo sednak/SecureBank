@@ -111,8 +111,19 @@ SecureBank/
 
 ## 🚀 Project Links
 
-- **GitHub Repository:** https://github.com/sednak/SecureBank
-- **Live Application:** Add your deployed application link here.
+## 🚀 Live Application
+
+**Try SecureBank:** [Launch SecureBank Simulation](https://securebank-sednak.streamlit.app/)
+
+Explore the working simulated banking application, including:
+
+- User registration and login
+- Account balance management
+- Secure money transfers
+- Transaction history
+- AES, DES and RSA cryptography demonstrations
+
+*Note: This application is developed for educational purposes only. It does not support real financial transactions.*
 
 ## ⚠️ Disclaimer
 
