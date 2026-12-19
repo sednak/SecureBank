@@ -11,9 +11,15 @@ from Crypto.PublicKey import RSA
 from Crypto.Cipher import AES, PKCS1_OAEP
 from Crypto.Random import get_random_bytes
 
-DB = "SecureBank/database/securebank.db"
-KEY_DIR = "SecureBank/keys"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
+DATA_DIR = os.path.join(BASE_DIR, "data")
+DB = os.path.join(DATA_DIR, "securebank.db")
+
+KEY_DIR = os.path.join(DATA_DIR, "keys")
+
+# Create required folders automatically
+os.makedirs(DATA_DIR, exist_ok=True)
 os.makedirs(KEY_DIR, exist_ok=True)
 
 # Generate RSA keys if they do not exist
