@@ -1,0 +1,8 @@
+
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+keys/private.pem
+.env
+.streamlit/secrets.toml
